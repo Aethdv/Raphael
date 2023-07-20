@@ -28,7 +28,7 @@ private:
 // methods
 public:
     // Initializes Raphael with a name
-    v1_0_0(std::string name_in = "Raphael v1.0.0"): GamePlayer(name_in), tt(TABLE_SIZE) {
+    v1_0_0(std::string name_in): GamePlayer(name_in), tt(TABLE_SIZE) {
         PST::init_pst();
     }
 
